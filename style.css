@@ -44,7 +44,7 @@ body {
 .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 2rem;
+    padding: 0 4rem;
 }
 
 /* Header & Nav */
@@ -889,4 +889,77 @@ nav {
 .timeline-item p {
     font-size: 0.95rem;
     color: var(--text-dim);
+}
+
+/* Reduced spacing around About and Technical Expertise sections */
+#about.section {
+    padding-bottom: 20px;
+}
+
+#about .about-content {
+    margin-bottom: 0;
+}
+
+#skills.section {
+    padding-top: 40px;
+}
+
+;
+/* FINAL FIX - Remove huge gap between About and Technical Expertise */
+
+#about {
+    padding: 40px 0 0 !important;
+    margin-bottom: 0 !important;
+    height: auto !important;
+    min-height: unset !important;
+}
+
+#about .about-content {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+#skills {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+#about+#experience,
+#about+section {
+    margin-top: 0 !important;
+}
+
+/* FINAL PROFESSIONAL SECTION SPACING FIX */
+.section {
+    padding: 70px 0;
+}
+
+#about {
+    padding-bottom: 30px !important;
+    margin-bottom: 0 !important;
+}
+
+#about .about-content {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+#skills {
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+    margin-top: 0 !important;
+}
+
+#certifications {
+    padding-top: 30px !important;
+    margin-top: 0 !important;
+}
+
+/* HIDE EXPERIENCE AND SEEKING SECTIONS */
+#experience {
+    display: none !important;
+}
+
+#seeking {
+    display: none !important;
 }

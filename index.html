@@ -20,14 +20,6 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
-        /* FIX: About section ka extra space khatam */
-        #about.section {
-            padding-bottom: 40px !important;
-        }
-        #about .about-content {
-            margin-bottom: 0 !important;
-        }
-
         /* FIX: Hero name responsive */
         .name {
             font-size: clamp(1.8rem, 4.5vw, 4rem) !important;
@@ -86,6 +78,41 @@
             font-size: 0.95rem;
         }
     </style>
+
+    <style>
+    /* UNIFIED SECTION SPACING - Removes all gaps between sections */
+    .section {
+        padding: 60px 0;
+        margin: 0 !important;
+    }
+
+    .section-title {
+        margin-bottom: 2rem;
+        margin-top: 0;
+    }
+
+    /* Remove all margins from content elements */
+    #about,
+    #skills,
+    #certifications,
+    #projects,
+    #experience,
+    #seeking,
+    #resume-section,
+    #achievements,
+    #services,
+    #contact {
+        margin: 0 !important;
+        padding: 60px 0 !important;
+    }
+
+    #about .about-content,
+    #about .about-content p {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    </style>
+
 </head>
 
 <body class="dark-mode">
@@ -119,7 +146,7 @@
                     <h3 class="title-typing"><span id="typing-text"></span><span class="cursor">|</span></h3>
                     <p class="intro">Passionate Computer Science graduate from Sukkur IBA University with interests in Artificial Intelligence, Full Stack Development, Machine Learning, and Software Engineering. Focused on building intelligent solutions that solve real-world problems.</p>
                     <div class="hero-btns">
-                        <a href="resume.pdf" download="Muhammad_Mubashir_Shah_Resume.pdf" class="btn btn-primary"><i class="fas fa-file-download"></i> Download Resume (PDF)</a>
+                        <a href="Mubashir_Hussain_Resume.pdf" download="Mubashir_Hussain_Resume.pdf" class="btn btn-primary"><i class="fas fa-file-download"></i> Download Resume (PDF)</a>
                         <a href="#contact" class="btn btn-secondary">Contact Me</a>
                     </div>
                     <div class="social-icons">
@@ -130,7 +157,7 @@
                 </div>
                 <div class="hero-image">
                     <div class="image-wrapper">
-                        <img loading="lazy" src="IMG_2176.JPG.jpeg" alt="Muhammad Mubashir Hussain Shah" id="profile-img">
+                        <img loading="lazy" src="mubashir.jpeg" alt="Muhammad Mubashir Hussain Shah" id="profile-img">
                         <div class="floating-icons">
                             <i class="fab fa-python icon-1"></i>
                             <i class="fab fa-js icon-2"></i>
@@ -146,7 +173,7 @@
             </div>
         </section>
 
-        <!-- About — FIX: padding-bottom kam kiya -->
+        <!-- About -->
         <section id="about" class="section container">
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
@@ -155,66 +182,7 @@
             </div>
         </section>
 
-        <!-- Experience -->
-        <section id="experience" class="section reveal-hidden">
-            <div class="container">
-                <h2 class="section-title">Academic Projects & Practical Experience</h2>
-                <div class="experience-intro">
-                    <p>I have worked on multiple academic and personal software development projects involving Artificial Intelligence, Machine Learning, Web Development, Full Stack Development, Computer Vision, RAG Applications, and Database Design.</p>
-                    <div class="opportunity-badges">
-                        <span class="badge active-seeking"><i class="fas fa-check-circle"></i> Open to Internship Opportunities</span>
-                        <span class="badge active-seeking"><i class="fas fa-check-circle"></i> Open to Full-Time Opportunities</span>
-                        <span class="badge active-seeking"><i class="fas fa-briefcase"></i> Open to Freelance Projects</span>
-                    </div>
-                </div>
-                <div class="resume-grid">
-                    <div class="experience-col">
-                        <div class="timeline">
-                            <div class="timeline-item">
-                                <div class="time">2023 - Present</div>
-                                <div class="institution">Personal Project Development</div>
-                                <p>Design, development, and testing of real-world academic and personal projects. Gained hands-on experience in full-stack AI applications.</p>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="time">2024</div>
-                                <div class="institution">Team Collaboration (Academic)</div>
-                                <p>Collaborated with peers on complex database and software engineering projects, implementing agile methodologies.</p>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="time">Ongoing</div>
-                                <div class="institution">Self-Learning Journey</div>
-                                <p>Continuous learning of modern frameworks and AI techniques through platforms like Coursera and MongoDB University.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seeking -->
-        <section id="seeking" class="section reveal-hidden seeking-bg">
-            <div class="container">
-                <h2 class="section-title">Currently Seeking Opportunities</h2>
-                <div class="seeking-wrapper glass-card">
-                    <div class="seeking-content">
-                        <h3>I am actively seeking:</h3>
-                        <ul class="seeking-list">
-                            <li><i class="fas fa-code"></i> Software Engineering Roles</li>
-                            <li><i class="fas fa-brain"></i> AI Engineering Roles</li>
-                            <li><i class="fas fa-layer-group"></i> Full Stack Development Roles</li>
-                            <li><i class="fas fa-graduation-cap"></i> Graduate Trainee Programs</li>
-                            <li><i class="fas fa-user-graduate"></i> Internship Opportunities</li>
-                            <li><i class="fas fa-laptop-code"></i> Freelance Projects</li>
-                        </ul>
-                        <div class="seeking-footer">
-                            <a href="#contact" class="btn btn-secondary hire-me-btn">Hire Me <i class="fas fa-paper-plane"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills — DL section added -->
+        <!-- Skills -->
         <section id="skills" class="section container">
             <h2 class="section-title">Technical Expertise</h2>
             <div class="skills-grid">
@@ -238,7 +206,7 @@
                     <h3><i class="fas fa-server"></i> Backend</h3>
                     <ul>
                         <li>Node.js, Express.js</li>
-                        <li>REST APIs, Auth, .NET</li>
+                        <li>REST APIs</li>
                     </ul>
                 </div>
                 <div class="skill-category glass-card">
@@ -248,7 +216,6 @@
                         <li>NLP, Scikit-Learn, TensorFlow</li>
                     </ul>
                 </div>
-                <!-- NEW: Deep Learning card -->
                 <div class="skill-category glass-card">
                     <h3><i class="fas fa-project-diagram"></i> Deep Learning</h3>
                     <ul>
@@ -268,8 +235,7 @@
                 <div class="skill-category glass-card">
                     <h3><i class="fas fa-cloud"></i> DevOps & Tools</h3>
                     <ul>
-                        <li>Git, Docker, GitHub Actions</li>
-                        <li>Linux, Postman, Figma</li>
+                        <li>Git, Docker, Figma</li>
                         <li>CI/CD Pipelines</li>
                     </ul>
                 </div>
@@ -277,8 +243,7 @@
                     <h3><i class="fas fa-network-wired"></i> Networking Basics</h3>
                     <ul>
                         <li>TCP/IP, DNS, HTTP/HTTPS</li>
-                        <li>REST APIs, WebSockets</li>
-                        <li>Firewalls, Load Balancing</li>
+                        <li>REST APIs</li>
                     </ul>
                 </div>
             </div>
@@ -292,13 +257,13 @@
                     <div class="cert-badge"><i class="fab fa-google"></i></div>
                     <h3>Google AI Essentials</h3>
                     <p>Focuses on AI concepts, responsible AI usage, and practical applications.</p>
-                    <a href="#" class="btn btn-primary btn-sm">View Certificate</a>
+                    <a href="https://coursera.org/share/a86b25fd95b06d52d1e19697ddb1c734" target="_blank" class="btn btn-primary btn-sm">View Certificate</a>
                 </div>
                 <div class="cert-card glass-card">
                     <div class="cert-badge"><i class="fab fa-google"></i></div>
                     <h3>Google Prompting Essentials</h3>
                     <p>Covers advanced prompt engineering techniques and AI interaction strategies.</p>
-                    <a href="#" class="btn btn-primary btn-sm">View Certificate</a>
+                    <a href="https://coursera.org/share/f1e21b549eb12ea3a3aced2e8f6a34c6" target="_blank" class="btn btn-primary btn-sm">View Certificate</a>
                 </div>
                 <div class="cert-card glass-card">
                     <div class="cert-badge"><i class="fas fa-database"></i></div>
@@ -314,7 +279,7 @@
             <h2 class="section-title">Featured Projects</h2>
             <div class="projects-grid">
 
-                <!-- Project 1: AI Music — online pic -->
+                <!-- Project 1: AI Music -->
                 <div class="project-card glass-card">
                     <div class="project-img">
                         <img loading="lazy"
@@ -330,8 +295,8 @@
                             <span>Python</span><span>Scikit-Learn</span><span>Spotify API</span><span>Flask</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> Source</a>
-                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/Mood-Music-System-" target="_blank"><i class="fab fa-github"></i> Source</a>
+                            <a href="https://github.com/mubashir-shah/Mood-Music-System-" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                         </div>
                     </div>
                 </div>
@@ -353,7 +318,7 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/mubashir-shah/RAG-ChatBot-Using-Langchain-" target="_blank"><i class="fab fa-github"></i> Source</a>
-                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/RAG-ChatBot-Using-Langchain-" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                         </div>
                     </div>
                 </div>
@@ -374,52 +339,30 @@
                             <span>React</span><span>Node</span><span>Express</span><span>MongoDB</span>
                         </div>
                         <div class="project-links">
-                            <a href="#"><i class="fab fa-github"></i> Source</a>
-                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/AI-Lawyer" target="_blank"><i class="fab fa-github"></i> Source</a>
+                            <a href="https://github.com/mubashir-shah/AI-Lawyer" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Project 4: YOLOv11 -->
+                <!-- Project 4: Face Attendance System -->
                 <div class="project-card glass-card">
                     <div class="project-img">
                         <img loading="lazy"
-                            src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=1000"
-                            alt="Object Detection YOLOv11"
+                            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000"
+                            alt="Face Attendance System"
                             onerror="this.classList.add('broken')">
-                        <div class="img-fallback"><i class="fas fa-eye"></i><span>Object Detection</span></div>
+                        <div class="img-fallback"><i class="fas fa-face-smile"></i><span>Face Attendance</span></div>
                     </div>
                     <div class="project-info">
-                        <h3>Object Detection YOLOv11</h3>
-                        <p>Real-time system capable of detecting and tracking multiple objects in images and video streams using computer vision.</p>
+                        <h3>Face Attendance System</h3>
+                        <p>Real-time facial recognition system for automated attendance tracking using computer vision and deep learning.</p>
                         <div class="tech-stack">
-                            <span>Python</span><span>YOLOv11</span><span>OpenCV</span><span>Deep Learning</span>
+                            <span>Python</span><span>OpenCV</span><span>Deep Learning</span><span>Face Recognition</span>
                         </div>
                         <div class="project-links">
-                            <a href="#"><i class="fab fa-github"></i> Source</a>
-                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5: Form Automation — online pic -->
-                <div class="project-card glass-card">
-                    <div class="project-img">
-                        <img loading="lazy"
-                            src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&q=80&w=1000"
-                            alt="Web-Based Form Filling Automation Platform"
-                            onerror="this.classList.add('broken')">
-                        <div class="img-fallback"><i class="fas fa-robot"></i><span>Form Automation</span></div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Web-Based Form Filling Automation Platform</h3>
-                        <p>A robust automation tool designed to streamline complex data entry tasks across various web platforms and dashboards.</p>
-                        <div class="tech-stack">
-                            <span>JavaScript</span><span>Puppeteer</span><span>Node.js</span><span>Automation</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> Source</a>
-                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/Face-Attendance-System-" target="_blank"><i class="fab fa-github"></i> Source</a>
+                            <a href="https://github.com/mubashir-shah/Face-Attendance-System-" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                         </div>
                     </div>
                 </div>
@@ -505,8 +448,8 @@
                 </div>
                 <div class="service-card glass-card">
                     <i class="fab fa-docker"></i>
-                    <h3>Docker & DevOps</h3>
-                    <p>Containerizing applications with Docker and setting up CI/CD pipelines.</p>
+                    <h3>Docker</h3>
+                    <p>Containerizing applications with Docker for consistent and reliable deployment.</p>
                 </div>
                 <div class="service-card glass-card">
                     <i class="fas fa-network-wired"></i>
@@ -520,14 +463,6 @@
         <section id="contact" class="section container">
             <h2 class="section-title">Contact Me</h2>
             <div class="contact-wrapper">
-                <!-- 
-                    FORMSPREE SETUP (1 minute):
-                    1. formspree.io pe jao
-                    2. Sign up free
-                    3. "New Form" banao
-                    4. Neeche wali action URL mein apna form ID daalo
-                    5. Pehli baar submit hone par email confirm karana hoga
-                -->
                 <form id="contact-form" class="glass-card" action="https://formspree.io/f/xgobalgq" method="POST">
                     <input type="hidden" name="_replyto" value="muhammadmubashirhussainshah.bscsf22@iba-suk.edu.pk">
                     <input type="hidden" name="_subject" value="New Portfolio Contact - Mubashir Shah">
