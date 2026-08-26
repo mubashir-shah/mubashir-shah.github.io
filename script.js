@@ -12,22 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 500);
     });
 
-    // Custom Cursor
-    const cursor = document.querySelector('.custom-cursor');
-    const cursorOutline = document.querySelector('.custom-cursor-outline');
-
-    if (cursor && cursorOutline) {
-        window.addEventListener('mousemove', (e) => {
-            cursor.style.left = `${e.clientX}px`;
-            cursor.style.top = `${e.clientY}px`;
-
-            setTimeout(() => {
-                cursorOutline.style.left = `${e.clientX - 16}px`;
-                cursorOutline.style.top = `${e.clientY - 16}px`;
-            }, 50);
-        });
-    }
-
     // Typing Effect
     const typingText = document.getElementById('typing-text');
 

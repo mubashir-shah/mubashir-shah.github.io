@@ -34,7 +34,7 @@
             height: 200px;
             overflow: hidden;
             position: relative;
-            background: linear-gradient(135deg, #0a192f, #112240);
+            background: #141F30;
         }
         .project-img img {
             width: 100%;
@@ -56,7 +56,7 @@
             justify-content: center;
             flex-direction: column;
             gap: 10px;
-            color: #64ffda;
+            color: #8FD3C7;
             opacity: 0.5;
         }
         .project-img img.broken ~ .img-fallback {
@@ -68,9 +68,9 @@
         /* Contact form feedback */
         .form-success {
             display: none;
-            background: rgba(100,255,218,0.1);
-            border: 1px solid #64ffda;
-            color: #64ffda;
+            background: rgba(143,211,199,0.08);
+            border: 1px solid rgba(143,211,199,0.32);
+            color: #8FD3C7;
             padding: 1rem;
             border-radius: 8px;
             text-align: center;
@@ -96,7 +96,6 @@
     #skills,
     #certifications,
     #projects,
-    #experience,
     #seeking,
     #resume-section,
     #achievements,
@@ -117,8 +116,6 @@
 
 <body class="dark-mode">
     <div id="loader" class="loader-wrapper"><div class="loader"></div></div>
-    <div class="custom-cursor"></div>
-    <div class="custom-cursor-outline"></div>
 
     <header>
         <nav id="navbar" class="container">
@@ -126,6 +123,7 @@
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -142,16 +140,16 @@
             <div class="container hero-content">
                 <div class="hero-text">
                     <h2 class="greeting">Hi, I'm</h2>
-                    <h1 class="name">Muhammad Mubashir<br>Hussain Shah</h1>
-                    <h3 class="title-typing"><span id="typing-text"></span><span class="cursor">|</span></h3>
-                    <p class="intro">Passionate Computer Science graduate from Sukkur IBA University with interests in Artificial Intelligence, Full Stack Development, Machine Learning, and Software Engineering. Focused on building intelligent solutions that solve real-world problems.</p>
+                    <h1 class="name">Mubashir Shah</h1>
+                    <p class="hero-role">AI Engineer | Software Engineer | Full-Stack Developer</p>
+                    <p class="intro">Computer Science graduate from Sukkur IBA University specializing in Artificial Intelligence, Machine Learning, Full-Stack Development, and software engineering. Experienced in building AI-powered applications, RAG systems, automation workflows, chatbots, and scalable web solutions. Skilled in Python, JavaScript, React.js, Node.js, LangChain, n8n, databases, and modern development tools. Focused on building practical, reliable, and user-centered solutions that solve real-world problems.</p>
                     <div class="hero-btns">
-                        <a href="Mubashir_Hussain_Resume.pdf" download="Mubashir_Hussain_Resume.pdf" class="btn btn-primary"><i class="fas fa-file-download"></i> Download Resume (PDF)</a>
-                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="Mubashir-shah-Resume.pdf" download="Mubashir-shah-Resume.pdf" class="btn btn-secondary"><i class="fas fa-file-download"></i> Download Resume</a>
                     </div>
                     <div class="social-icons">
-                        <a href="https://github.com/mubashir-shah" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://linkedin.com/in/mubashir-shah" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/mubashir-shah" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/syed-mubashir-shah-18a726288/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
                         <a href="mailto:muhammadmubashirhussainshah.bscsf22@iba-suk.edu.pk"><i class="fas fa-envelope"></i></a>
                     </div>
                 </div>
@@ -174,110 +172,128 @@
         </section>
 
         <!-- About -->
-        <section id="about" class="section container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <p>Computer Science graduate from Sukkur IBA University with strong interests in Artificial Intelligence, Machine Learning, Full Stack Development, and Software Engineering. Passionate about solving real-world challenges through technology.</p>
-                <p>Strong believer in continuous learning, innovation, teamwork, and problem-solving. Quick learner with the ability to adapt to new technologies and development environments.</p>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Summary</h2>
+                <div class="about-content">
+                <p>Computer Science graduate specializing in AI engineering, software development, and workflow automation. I have built AI-enabled web applications, RAG systems, computer-vision projects, and full-stack solutions using Python, JavaScript, React.js, Node.js, REST APIs, and databases.</p>
+                </div>
             </div>
         </section>
 
         <!-- Skills -->
-        <section id="skills" class="section container">
-            <h2 class="section-title">Technical Expertise</h2>
-            <div class="skills-grid">
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="skills-grid">
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-brain"></i> AI &amp; Machine Learning</h3>
+                    <ul>
+                        <li>RAG, LangChain, LLMs, Prompt Engineering</li>
+                        <li>Machine Learning, TensorFlow, Keras, Scikit-learn</li>
+                        <li>OpenCV, YOLO</li>
+                    </ul>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-robot"></i> AI Automation</h3>
+                    <ul>
+                        <li>n8n, Webhooks, API Integration</li>
+                        <li>WhatsApp Bots, Telegram Bots</li>
+                    </ul>
+                </div>
                 <div class="skill-category glass-card">
                     <h3><i class="fas fa-code"></i> Programming</h3>
                     <ul>
-                        <li>JavaScript <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></li>
-                        <li>Python <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div></li>
-                        <li>C# <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div></li>
-                        <li>SQL <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div></li>
+                        <li>Python, JavaScript, Java, C++</li>
                     </ul>
                 </div>
                 <div class="skill-category glass-card">
                     <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
                     <ul>
-                        <li>React.js, Bootstrap, Tailwind</li>
-                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>React.js, HTML5, CSS3, JavaScript</li>
+                        <li>Responsive Design</li>
                     </ul>
                 </div>
                 <div class="skill-category glass-card">
                     <h3><i class="fas fa-server"></i> Backend</h3>
                     <ul>
-                        <li>Node.js, Express.js</li>
-                        <li>REST APIs</li>
+                        <li>Node.js, Express.js, REST APIs</li>
                     </ul>
                 </div>
                 <div class="skill-category glass-card">
-                    <h3><i class="fas fa-brain"></i> AI & ML</h3>
+                    <h3><i class="fas fa-database"></i> Databases</h3>
                     <ul>
-                        <li>RAG, LangChain, Prompt Eng.</li>
-                        <li>NLP, Scikit-Learn, TensorFlow</li>
+                        <li>MongoDB, MongoDB Atlas, MySQL, Qdrant</li>
                     </ul>
                 </div>
                 <div class="skill-category glass-card">
-                    <h3><i class="fas fa-project-diagram"></i> Deep Learning</h3>
+                    <h3><i class="fas fa-tools"></i> Tools &amp; Development</h3>
                     <ul>
-                        <li>Neural Networks (ANN, DNN)</li>
-                        <li>Convolutional Networks (CNN)</li>
-                        <li>Transformers & Attention</li>
-                        <li>TensorFlow, PyTorch, Keras</li>
+                        <li>Git, GitHub, Docker, Ubuntu, Postman</li>
                     </ul>
                 </div>
                 <div class="skill-category glass-card">
-                    <h3><i class="fas fa-eye"></i> Computer Vision</h3>
+                    <h3><i class="fas fa-file-alt"></i> Documentation</h3>
                     <ul>
-                        <li>YOLOv11, OpenCV</li>
-                        <li>Image Processing</li>
+                        <li>LaTeX, Overleaf, SRS, SDS, UML, ERD, Mermaid</li>
+                        <li>Technical Documentation</li>
                     </ul>
                 </div>
                 <div class="skill-category glass-card">
-                    <h3><i class="fas fa-cloud"></i> DevOps & Tools</h3>
+                    <h3><i class="fas fa-pen-ruler"></i> UI/UX</h3>
                     <ul>
-                        <li>Git, Docker, Figma</li>
-                        <li>CI/CD Pipelines</li>
+                        <li>UI/UX, Responsive Design</li>
                     </ul>
                 </div>
-                <div class="skill-category glass-card">
-                    <h3><i class="fas fa-network-wired"></i> Networking Basics</h3>
-                    <ul>
-                        <li>TCP/IP, DNS, HTTP/HTTPS</li>
-                        <li>REST APIs</li>
-                    </ul>
                 </div>
             </div>
         </section>
 
         <!-- Certifications -->
-        <section id="certifications" class="section container">
-            <h2 class="section-title">Certifications</h2>
-            <div class="certs-grid">
+        <section id="certifications" class="section">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <div class="certs-grid">
                 <div class="cert-card glass-card">
                     <div class="cert-badge"><i class="fab fa-google"></i></div>
                     <h3>Google AI Essentials</h3>
-                    <p>Focuses on AI concepts, responsible AI usage, and practical applications.</p>
+                    <p>Google</p>
                     <a href="https://coursera.org/share/a86b25fd95b06d52d1e19697ddb1c734" target="_blank" class="btn btn-primary btn-sm">View Certificate</a>
                 </div>
                 <div class="cert-card glass-card">
                     <div class="cert-badge"><i class="fab fa-google"></i></div>
                     <h3>Google Prompting Essentials</h3>
-                    <p>Covers advanced prompt engineering techniques and AI interaction strategies.</p>
+                    <p>Google</p>
                     <a href="https://coursera.org/share/f1e21b549eb12ea3a3aced2e8f6a34c6" target="_blank" class="btn btn-primary btn-sm">View Certificate</a>
                 </div>
                 <div class="cert-card glass-card">
                     <div class="cert-badge"><i class="fas fa-database"></i></div>
-                    <h3>MongoDB Atlas Certification</h3>
-                    <p>Cloud database management and MongoDB Atlas expertise.</p>
+                    <h3>MongoDB Atlas Certified</h3>
+                    <p>MongoDB</p>
                     <a href="#" class="btn btn-primary btn-sm">View Certificate</a>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-card glass-card">
+                    <div class="time">2022–2026</div>
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <p class="institution">Sukkur IBA University</p>
+                    <p>CGPA: 3.0 / 4.0</p>
                 </div>
             </div>
         </section>
 
         <!-- Projects -->
-        <section id="projects" class="section container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
 
                 <!-- Project 1: AI Music -->
                 <div class="project-card glass-card">
@@ -290,13 +306,12 @@
                     </div>
                     <div class="project-info">
                         <h3>AI Mood-Based Music Recommendation System</h3>
-                        <p>An intelligent system that analyzes user mood and preferences to suggest the perfect playlist using machine learning.</p>
+                        <p>Machine-learning system that analyzes user mood and preferences to recommend suitable playlists.</p>
                         <div class="tech-stack">
                             <span>Python</span><span>Scikit-Learn</span><span>Spotify API</span><span>Flask</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/mubashir-shah/Mood-Music-System-" target="_blank"><i class="fab fa-github"></i> Source</a>
-                            <a href="https://github.com/mubashir-shah/Mood-Music-System-" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/Mood-Music-System-" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Source</a>
                         </div>
                     </div>
                 </div>
@@ -311,14 +326,40 @@
                         <div class="img-fallback"><i class="fas fa-robot"></i><span>RAG ChatBot</span></div>
                     </div>
                     <div class="project-info">
-                        <h3>AI-Powered RAG ChatBot</h3>
-                        <p>A Retrieval-Augmented Generation chatbot that ingests PDFs into ChromaDB and uses Google Gemini Flash for accurate, context-aware answers.</p>
+                        <h3>RAG-Based AI Chatbot</h3>
+                        <p>Retrieval-Augmented Generation chatbot that ingests documents, retrieves relevant context, and generates grounded responses using an LLM.</p>
                         <div class="tech-stack">
                             <span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Google Gemini</span><span>Gradio</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/mubashir-shah/RAG-ChatBot-Using-Langchain-" target="_blank"><i class="fab fa-github"></i> Source</a>
-                            <a href="https://github.com/mubashir-shah/RAG-ChatBot-Using-Langchain-" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/RAG-ChatBot-Using-Langchain-" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project: SlotWise Booking Bot -->
+                <div class="project-card glass-card project-slotwise">
+                    <div class="project-img">
+                        <img loading="lazy"
+                            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=1000"
+                            alt="SlotWise Telegram Booking Automation Bot"
+                            onerror="this.classList.add('broken')">
+                        <div class="img-fallback"><i class="fab fa-telegram"></i><span>SlotWise Booking Bot</span></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>SlotWise — Telegram Booking Automation Bot</h3>
+                        <p class="project-category">AI Automation / Workflow Automation</p>
+                        <p>AI-powered Telegram booking bot built with n8n that automates service selection, date/time collection, slot availability, booking confirmation, and Google Sheets record management.</p>
+                        <ul class="project-features">
+                            <li>Conversational Telegram booking workflow</li>
+                            <li>Automated slot selection and booking confirmation</li>
+                            <li>Google Sheets integration for booking records</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>n8n</span><span>Telegram</span><span>Groq / LLM API</span><span>Google Sheets</span><span>Workflow Automation</span><span>AI Automation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/mubashir-shah/Devsynt-ai-internship-Mubashir-shah" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> View on GitHub</a>
                         </div>
                     </div>
                 </div>
@@ -334,13 +375,12 @@
                     </div>
                     <div class="project-info">
                         <h3>AI-Based Smart Lawyer</h3>
-                        <p>Legal assistance platform for Pakistani Law featuring chatbot, contract summarization, and loophole detection.</p>
+                        <p>Final-year legal-tech platform for Pakistani law combining RAG, legal search, document summarization, chatbot assistance, and contract loophole detection.</p>
                         <div class="tech-stack">
                             <span>React</span><span>Node</span><span>Express</span><span>MongoDB</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/mubashir-shah/AI-Lawyer" target="_blank"><i class="fab fa-github"></i> Source</a>
-                            <a href="https://github.com/mubashir-shah/AI-Lawyer" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/AI-Lawyer" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Source</a>
                         </div>
                     </div>
                 </div>
@@ -356,45 +396,68 @@
                     </div>
                     <div class="project-info">
                         <h3>Face Attendance System</h3>
-                        <p>Real-time facial recognition system for automated attendance tracking using computer vision and deep learning.</p>
+                        <p>Computer-vision system for facial recognition and automated attendance tracking.</p>
                         <div class="tech-stack">
                             <span>Python</span><span>OpenCV</span><span>Deep Learning</span><span>Face Recognition</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/mubashir-shah/Face-Attendance-System-" target="_blank"><i class="fab fa-github"></i> Source</a>
-                            <a href="https://github.com/mubashir-shah/Face-Attendance-System-" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="https://github.com/mubashir-shah/Face-Attendance-System-" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Source</a>
                         </div>
                     </div>
                 </div>
 
+                </div>
             </div>
         </section>
 
-        <!-- Education & Experience -->
-        <section id="resume-section" class="section container">
-            <div class="resume-grid">
-                <div class="education">
-                    <h2 class="section-title">Education</h2>
-                    <div class="timeline">
-                        <div class="timeline-item glass-card">
-                            <div class="time">2022 - 2026</div>
-                            <div class="content">
-                                <h3>Bachelor of Science in Computer Science</h3>
-                                <p class="institution">Sukkur IBA University</p>
-                                <p>CGPA: 3.0</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- Experience -->
+        <section id="experience" class="section">
+            <div class="container">
                 <div class="experience">
                     <h2 class="section-title">Experience</h2>
                     <div class="timeline">
                         <div class="timeline-item glass-card">
-                            <div class="time">Present</div>
+                            <div class="time">Internship</div>
                             <div class="content">
-                                <h3>Software Engineering Intern</h3>
-                                <p class="institution">Industry Partner / Placeholder</p>
-                                <p>Gaining hands-on experience in full-stack development and AI integration.</p>
+                                <h3>AI Engineer Intern</h3>
+                                <p class="institution">DevSynt</p>
+                                <ul class="experience-details">
+                                    <li>Built practical AI automation and workflow systems using n8n.</li>
+                                    <li>Developed WhatsApp and Telegram bot workflows, integrating APIs, external services, and webhooks.</li>
+                                    <li>Used ngrok for local development, testing, and integration; debugged and refined workflow logic.</li>
+                                </ul>
+                                <div class="experience-tags">
+                                    <span>n8n</span><span>Python</span><span>APIs</span><span>Webhooks</span><span>WhatsApp</span><span>Telegram</span><span>Automation</span><span>ngrok</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-item glass-card">
+                            <div class="time">Project-Based</div>
+                            <div class="content">
+                                <h3>Freelance &amp; Independent Software Developer</h3>
+                                <ul class="experience-details">
+                                    <li>Developed web and AI-enabled applications based on project requirements.</li>
+                                    <li>Worked with React.js, Node.js, Python, REST APIs, and databases to build frontend-to-backend integrations.</li>
+                                    <li>Handled reusable components, debugging, testing, documentation, and iterative improvements independently.</li>
+                                </ul>
+                                <div class="experience-tags">
+                                    <span>React.js</span><span>Node.js</span><span>Python</span><span>REST APIs</span><span>Databases</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-item glass-card">
+                            <div class="time">Academic Projects</div>
+                            <div class="content">
+                                <h3>Academic Software Project Developer</h3>
+                                <p class="institution">Sukkur IBA University</p>
+                                <ul class="experience-details">
+                                    <li>Developed academic software and AI projects through individual and team-based work.</li>
+                                    <li>Worked on full-stack development, AI/ML, RAG, computer vision, APIs, and databases in a three-person final-year project team.</li>
+                                    <li>Applied Git, testing, debugging, technical documentation, and performance optimization.</li>
+                                </ul>
+                                <div class="experience-tags">
+                                    <span>Full Stack</span><span>AI/ML</span><span>RAG</span><span>Computer Vision</span><span>Git</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -403,29 +466,21 @@
         </section>
 
         <!-- Achievements -->
-        <section id="achievements" class="section container">
-            <h2 class="section-title">Accomplishments</h2>
-            <div class="achievements-grid">
-                <div class="achievement-card glass-card"><i class="fas fa-trophy"></i><p>Google AI Essentials Certified</p></div>
-                <div class="achievement-card glass-card"><i class="fas fa-award"></i><p>Google Prompting Essentials Certified</p></div>
-                <div class="achievement-card glass-card"><i class="fas fa-certificate"></i><p>MongoDB Atlas Certified</p></div>
-                <div class="achievement-card glass-card"><i class="fas fa-star"></i><p>Multiple AI and Full Stack Projects Completed</p></div>
-            </div>
-            <div class="github-showcase glass-card">
-                <h3>GitHub Showcase</h3>
-                <div class="github-stats">
-                    <div class="stat"><span>10+</span>Repositories</div>
-                    <div class="stat"><span>Python</span>Top Language</div>
-                    <div class="stat"><span>Active</span>Contributions</div>
+        <section id="achievements" class="section">
+            <div class="container">
+                <h2 class="section-title">Achievements &amp; Activities</h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card glass-card"><i class="fas fa-trophy"></i><p>Hackathon 2025 Participant</p></div>
+                    <div class="achievement-card glass-card"><i class="fas fa-users"></i><p>Certification Executive — Computer Science Society</p></div>
                 </div>
-                <p>Check out my latest open-source work on GitHub: <a href="https://github.com/mubashir-shah" target="_blank" style="color: var(--accent-color);">@mubashir-shah</a></p>
             </div>
         </section>
 
-        <!-- Services -->
-        <section id="services" class="section container">
-            <h2 class="section-title">Services</h2>
-            <div class="services-grid">
+        <!-- Legacy Services content is kept in the source but hidden from the final recruiter flow. -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title">Services</h2>
+                <div class="services-grid">
                 <div class="service-card glass-card">
                     <i class="fas fa-brain"></i>
                     <h3>AI Solutions</h3>
@@ -456,13 +511,21 @@
                     <h3>Networking Basics</h3>
                     <p>Configuring TCP/IP, DNS, HTTP/HTTPS, and REST API integrations for reliable connectivity.</p>
                 </div>
+                </div>
             </div>
         </section>
 
         <!-- Contact Me — Formspree connected -->
-        <section id="contact" class="section container">
-            <h2 class="section-title">Contact Me</h2>
-            <div class="contact-wrapper">
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Let's Build Something Useful.</h2>
+                <p class="contact-intro">Available for opportunities involving AI engineering, software development, automation, and full-stack development.</p>
+                <div class="contact-links">
+                    <a class="btn btn-primary" href="mailto:muhammadmubashirhussainshah.bscsf22@iba-suk.edu.pk"><i class="fas fa-envelope"></i> Email</a>
+                    <a class="btn btn-primary" href="https://www.linkedin.com/in/syed-mubashir-shah-18a726288/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a class="btn btn-primary" href="https://github.com/mubashir-shah" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+                <div class="contact-wrapper">
                 <form id="contact-form" class="glass-card" action="https://formspree.io/f/xgobalgq" method="POST">
                     <input type="hidden" name="_replyto" value="muhammadmubashirhussainshah.bscsf22@iba-suk.edu.pk">
                     <input type="hidden" name="_subject" value="New Portfolio Contact - Mubashir Shah">
@@ -485,13 +548,14 @@
                         Message sent successfully! I will get back to you soon.
                     </div>
                 </form>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
         <div class="container footer-content">
-            <p>&copy; 2026 Muhammad Mubashir Hussain Shah. All rights reserved.</p>
+            <p>&copy; 2026 Mubashir Shah</p>
             <div class="footer-links">
                 <a href="#hero">Home</a>
                 <a href="#about">About</a>
@@ -499,8 +563,9 @@
                 <a href="#projects">Projects</a>
             </div>
             <div class="footer-socials">
-                <a href="https://github.com/mubashir-shah" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/mubashir-shah" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/mubashir-shah" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/syed-mubashir-shah-18a726288/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:muhammadmubashirhussainshah.bscsf22@iba-suk.edu.pk"><i class="fas fa-envelope"></i></a>
             </div>
         </div>
         <button id="back-to-top" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
@@ -549,7 +614,7 @@
       "name": "Muhammad Mubashir Hussain Shah",
       "jobTitle": "Software & AI Engineer",
       "url": "https://mubashirshah.me/",
-      "sameAs": ["https://github.com/mubashir-shah", "https://linkedin.com/in/mubashir-shah"]
+    "sameAs": ["https://github.com/mubashir-shah", "https://www.linkedin.com/in/syed-mubashir-shah-18a726288/"]
     }
     </script>
 </body>
